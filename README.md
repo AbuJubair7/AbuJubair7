@@ -21,8 +21,6 @@
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=AbuJubair7&label=Profile%20views&color=06B6D4&style=flat" alt="Profile views" />
-
 </div>
 
 ---
