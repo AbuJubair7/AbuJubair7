@@ -35,7 +35,6 @@ Software engineer and competitive programmer from Bangladesh. I build reliable b
 - 💼 **Software Engineer Intern @ Astha IT** — built production features with ASP.NET Core, Next.js and PostgreSQL
 - 🏆 **Sports Programmer** — Codeforces **Specialist** (peak **1424**), **1,500+ problems** solved, ICPC Asia Dhaka Regionalist
 - 🤖 **Currently exploring** — agentic AI, LLM tool calling and automating software workflows
-- 🌱 **Goal** — establish myself as a professional Software Engineer and reach **Expert** on Codeforces
 
 ---
 
@@ -45,7 +44,6 @@ Software engineer and competitive programmer from Bangladesh. I build reliable b
 | :--- | :--- | :--- |
 | **[TalentX](https://github.com/AbuJubair7/talentx-mono)** | AI-powered recruitment platform — role-based access, hiring pipeline, AI resume extraction | ASP.NET Core · C# · Next.js · PostgreSQL · AWS S3 |
 | **[Xpense](https://xpense-sand.vercel.app/)** | AI personal finance workspace — accounts, income, expenses, loans and net-worth dashboards ([backend](https://github.com/AbuJubair7/xpense-backend)) | NestJS · React · PostgreSQL · Vercel AI SDK |
-| **[CF File Submit](https://github.com/AbuJubair7/cf-file-submit)** | Chrome extension — submit a local solution file to Codeforces in one click | JavaScript · Chrome Extension (MV3) |
 
 ---
 
@@ -109,12 +107,6 @@ Software engineer and competitive programmer from Bangladesh. I build reliable b
 ---
 
 <div align="center">
-
-### 🤝 Let's Connect
-
-Open to Software Engineer opportunities — Dhaka or remote.
-
-<i>"Code is the roadmap to the future."</i> 🚀
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" width="100%" />
 
